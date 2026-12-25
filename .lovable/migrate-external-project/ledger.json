@@ -1,0 +1,93 @@
+[
+ {
+  "capability": "code: Next.js frontend (pages, components)",
+  "source": "frontend/",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "Blood-bank placeholder page from the source was not carried over (it had no backend)"
+ },
+ {
+  "capability": "code: FastAPI backend (10 routers)",
+  "source": "backend/app/api",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "code: ml/ rule-based triage, specialty recommender, mock vision model",
+  "source": "ml/, backend/app/services/triage.py",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "Mock vision model replaced by AI Gateway image analysis"
+ },
+ {
+  "capability": "schema",
+  "source": "backend/app/models/models.py (SQLite)",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "records",
+  "source": "backend/scripts/seed.py (demo only, no export)",
+  "outcome": "migrate",
+  "status": "pending",
+  "next_action": "Only demo seed data existed in the archive; ask the user for an export if real records exist"
+ },
+ {
+  "capability": "auth identities",
+  "source": "JWT + bcrypt users table",
+  "outcome": "migrate",
+  "status": "pending",
+  "next_action": "No user export; demo accounts not recreated. First admin email requested from the user"
+ },
+ {
+  "capability": "authorization (user/doctor/admin)",
+  "source": "backend role checks",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "Patient and admin gates checked in browser; doctor queue with a real doctor account not exercised"
+ },
+ {
+  "capability": "uploaded file bytes (injury photos)",
+  "source": "backend storage/uploads (not in archive)",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "Private bucket injury-photos; no source files to import"
+ },
+ {
+  "capability": "external providers",
+  "source": "optional GOOGLE_MAPS_API_KEY / MAPBOX_TOKEN, unused",
+  "outcome": "replace",
+  "status": "verified",
+  "next_action": "OpenStreetMap tiles via Leaflet"
+ },
+ {
+  "capability": "public endpoints / webhooks / schedules",
+  "source": "none found",
+  "outcome": "n/a",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "secrets",
+  "source": "SECRET_KEY (JWT) \u2014 replaced by Cloud auth",
+  "outcome": "drop",
+  "status": "verified",
+  "next_action": ""
+ },
+ {
+  "capability": "cutover",
+  "source": "docker-compose / GitHub workflows",
+  "outcome": "drop",
+  "status": "pending",
+  "next_action": "User publishes from Lovable"
+ },
+ {
+  "capability": "verification",
+  "source": "",
+  "outcome": "",
+  "status": "verified",
+  "next_action": "Public pages (390px and 1280px), chat, emergency interrupt, injury check, booking, double-booking, dashboards, admin tabs. Not checked: sign-up email confirmation, password reset email, voice in a real browser, doctor-side confirm flow"
+ }
+]

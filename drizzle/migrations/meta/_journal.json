@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798056165818,
+      "tag": "0000_medinexa_core_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798056205542,
+      "tag": "0001_injury_photo_storage_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798059055115,
+      "tag": "0002_staff_email_for_doctors",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1798108225481,
+      "tag": "0003_system_settings_public_flag",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1798202923886,
+      "tag": "0004_revoke_access_on_suspend_and_reject",
+      "breakpoints": true
+    }
+  ]
+}
